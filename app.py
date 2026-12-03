@@ -1,5 +1,8 @@
 from pathlib import Path
 import streamlit as st
+EMAIL = "28-mahak.sahu@fiib.edu.in"
+
+LINKEDIN_URL = "https://www.linkedin.com/in/mahaksahu16"
 
 ROOT = Path(__file__).parent
 ASSETS = ROOT / "assets"
@@ -232,9 +235,7 @@ elif page == "Learning & Skills":
         st.markdown("""<div class="soft-panel"><div class="section-kicker">02 · DIGITAL TOOLS</div><h3>Tools & Analytics</h3>
         <div class="gold-line"></div><p>Excel<br>SQL<br>Python<br>Power BI<br>Data visualization</p></div>""", unsafe_allow_html=True)
     st.caption("Skill levels are intentionally not rated here. This section can be updated as practical experience grows.")
-EMAIL = "28-mahak.sahu@fiib.edu.in"
 
-LINKEDIN_URL = "https://www.linkedin.com/in/mahaksahu16"
 
 elif page == "Contact":
     st.markdown('<div class="section-kicker">LET’S CONNECT</div><div class="section-heading">Open to meaningful conversations.</div>', unsafe_allow_html=True)

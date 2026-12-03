@@ -19,8 +19,8 @@ INTRO = (
     "building my understanding of finance, business research and analytical problem-solving. "
     "This portfolio brings together selected projects and learning experiences."
 )
-EMAIL = ""          # Add a professional email if you want it displayed.
-LINKEDIN_URL = ""   # Add your LinkedIn profile URL.
+EMAIL = "28-mahak.sahu@fiib.edu.in"
+LINKEDIN_URL = "https://www.linkedin.com/in/mahaksahu16"
 RESUME_FILE = DOCS / "Mahak_Sahu_Resume.pdf"
 
 PROJECTS = [

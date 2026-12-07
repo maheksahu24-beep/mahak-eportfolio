@@ -453,7 +453,7 @@ PROJECTS = [
             "presenting a recommendation supported by quantified analysis."
         ),
         "callout_text": (
-            "Competition: Exelerai Delhi (shared through the Amistop app). Journey: cleared Round 1 "
+            "Competition: XLRI Delhi (shared through the Amistop app). Journey: cleared Round 1 "
             "and Round 2; selected among eight teams for Round 3 and presented the solution."
         ),
         "callout_caption": (
